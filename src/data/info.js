@@ -8,59 +8,66 @@ export const SAMPLE = {
     github: "https://github.com/samueljmacedo",
     website: "https://samueljmacedo.github.io/portfolio/",
     summary: [
-      'Full-stack developer with hands-on experience building and maintaining scalable applications using Java, Spring Boot, TypeScript, ReactJS, and NestJS, backed by a prior background in network and endpoint security that strengthened my problem-solving and systems-thinking skills.',
-      'At Synergia, I\'ve grown into a Tech Lead role: facilitating sprint planning, leading code reviews, and mentoring more than 15 junior developers and interns, while working with cross-functional teams of 5 to 15 people across Java, Oracle, and MongoDB-based systems.',
-      'I hold a degree in Engineering with a specialization in Software Engineering from PUC Minas, and I\'m a self-taught, didactic professional. I enjoy translating complex technical concepts into something the whole team can act on.'
+      'Full-stack engineer with five years of experience building production software in Java (Spring Boot) and React with TypeScript, mostly for government and industrial clients in Brazil: a public procurement platform integrated with the national procurement portal (PNCP), a government water access programme used across Brazil, a refinery damage dashboard and a 3D inspection platform.',
+      'From 2024 I also carried Tech Lead duties without the title: sprint planning, code reviews and architecture decisions. Over five years I have mentored 15+ developers and interns, mostly through pair programming, and I like writing things down so a team can act on them, such as the code style and commit-standards guides adopted on two projects.',
+      'Before software, I spent two and a half years in network and endpoint security, which still shapes how I think about validation and access control. I hold a BSc in Electronic and Telecommunications Engineering and a postgraduate specialization in Software Engineering from PUC Minas.'
     ]
   },
   experience: [
     {
       company: "Synergia",
       role: "Mid-Level Full-Stack Developer",
-      start: "Sep 2021",
-      end: "Present",
+      start: "Nov 2022",
+      end: "Aug 2026",
       location: "Remote",
       bullets: [
-        'Built and maintained scalable full-stack applications using Java, TypeScript, ReactJS, NestJS, Oracle, and MongoDB, supporting thousands of users/transactions in production.',
-        'Drove key architecture decisions, improving application response time, observability, user experience and increasing system reliability.',
-        'Led an Agile development team through sprint planning and code reviews, facilitating development and cutting rework.',
-        'Mentored 15+ junior developers and interns, accelerating team ramp-up time and raising overall code quality.',
-        'Partnered with cross-functional teams of 5 to 15 people to gather requirements and prioritize work, delivering hundreds of features on schedule.'
-      ],
-      note: 'Rapidly strengthened Java development skills within a '+
-        'year, earning trust from management to the point of mentoring and supporting '+
-        'colleagues.',
+        'Built and maintained full-stack applications in Java (Spring Boot), React, TypeScript, Angular, NestJS, Oracle and MongoDB for government and industrial clients, supporting thousands of users and transactions in production.',
+        'Built screens and backend for a government water access programme used across Brazil, replacing a process run by hand and in Excel, on mobile and desktop for field workers.',
+        'Integrated a public procurement platform with Brazil\'s National Public Procurement Portal (PNCP), with simulators to test the integration.',
+        'From 2024 carried Tech Lead duties: sprint planning, code reviews, and architecture decisions that improved response time and observability; wrote code style and commit-standards guides adopted on two projects.',
+        'Across both Synergia roles, mentored 15+ developers and interns through pair programming and by helping newer colleagues with debugging and backend and frontend questions.'
+      ]
+    },
+    {
+      company: "Synergia",
+      role: "Junior Full-Stack Developer",
+      start: "Sep 2021",
+      end: "Nov 2022",
+      location: "Remote",
+      bullets: [
+        'Developed and maintained full-stack applications with Java, React, Oracle and MongoDB in a 10-person Scrum team, from requirements and code review to delivery.',
+        'Promoted to Mid-Level in November 2022.'
+      ]
     },
     {
       company: "Altasnet",
-      role: "Cybersecurity Analyst",
-      start: "Abr 2019",
+      role: "Network and Security Analyst",
+      start: "Apr 2019",
       end: "Sep 2021",
       location: "Belo Horizonte, MG",
       bullets: [
         'Deployed Fortinet firewalls across 5 new environments, configuring interfaces, NAT rules, and security profiles to reduce the network\'s attack surface.',
-        'Rolled out Cylance endpoint security software in 2 corporate environments, tailoring it to business rules;',
+        'Rolled out Cylance endpoint security software in 2 corporate environments, tailoring it to business rules.',
         'Provided technical support for firewalls, antivirus, switches, and access points, maintaining 99% network infrastructure uptime for clients.',
         'Configured and deployed Aruba access points, producing Wi-Fi heatmap reports that improved signal coverage across 90% of mapped areas.'
       ]
     },
     {
       company: "Altasnet",
-      role: "IT intern",
-      start: "Abr 2018",
-      end: "Abr 2019",
+      role: "IT Intern",
+      start: "Apr 2018",
+      end: "Apr 2019",
       location: "Belo Horizonte, MG",
       bullets: [
-        'Delivered first-level technical support for firewalls, antivirus, switches, and access points, resolving 20 tickets per month.',
-        'Supported network infrastructure maintenance for corporate clients, helping reduce average incident response time;',
-        'Built the technical foundation in networking and security that led to a promotion to Network & Security Analyst in under a year.'
+        'First-level support for firewalls, antivirus, switches and access points, handling about 20 tickets per month.',
+        'Promoted to Network and Security Analyst after one year.'
       ]
     },
     {
       company: "PUC-MG",
       role: "Analytical Geometry Tutor",
-      start: "Abr 2016",
-      end: "Abr 2018",
+      start: "Apr 2016",
+      end: "Apr 2018",
       location: "Belo Horizonte, MG",
       bullets: [
         'Helped +100 students resolve questions in Analytical Geometry, improving comprehension of complex course concepts.',
@@ -72,7 +79,7 @@ export const SAMPLE = {
   education: [
     {
       institution: "Pontifical Catholic University of Minas Gerais - PUC-MG",
-      degree: "Major in Software Engineering",
+      degree: "Postgraduate Specialization in Software Engineering",
       start: "2021",
       end: "2021",
       description:
